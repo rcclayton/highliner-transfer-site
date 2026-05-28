@@ -4,6 +4,7 @@ Public landing page and download host for **Highliner Transfer**, a native macOS
 
 - **Planned live site:** `https://rcclayton.github.io/highliner-transfer-site/`
 - **Planned latest release:** `https://github.com/rcclayton/highliner-transfer-site/releases/latest`
+- **Current app version:** `v0.2`
 - **App source code:** private (`rcclayton/MacApp_CopyingFiles`)
 
 ## What's in this repo
@@ -34,6 +35,12 @@ When a new app build ships:
 2. Attach the DMG to a public release in this site repo.
 3. Name the release asset `Highliner-Transfer.dmg`, or update the link in `index.html`.
 4. Commit and push any copy/version changes.
+
+For the current v0.2 release, the site expects the public release asset to be:
+
+```text
+Highliner-Transfer.dmg
+```
 
 ## GitHub Pages setup
 
